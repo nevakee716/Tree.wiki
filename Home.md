@@ -2,7 +2,7 @@
 
 | Name             | Status  | Stable | Work but need more test | Nightly | Updated by        |
 |------------------|---------|--------|-------------------------|---------|-------------------|
-| Tree Layout      | Version | x      | 1.0                     | 1.x     | Mathias PFAUWADEL |
+| Tree Layout      | Version | x      | 1.2                     | 1.x     | Mathias PFAUWADEL |
 
 ## Patch Notes
 
