@@ -69,13 +69,6 @@ The nodeID of the left branch
 
 
 
-## Custom Display String
-
-Not Supported Yet, It only display name
-
-
-
-
 
 
 
