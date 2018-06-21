@@ -6,6 +6,7 @@
 
 ## Patch Notes
 
+* 1.3 : You use the layout in 
 * 1.0 : 1st version working
 
 ## TBD
@@ -39,15 +40,24 @@ Set the ID of the nodes you don't want to appear in the tree, the children will 
 
 List the popOut that you want to be used. (ex:scriptname1,popName1#scriptname2,popName2)
 
+### Horizontal Spacing : 
+
+Usually 150 is a good value
+
+### Right Branch Node ID : (mandatory)
+
+The nodeID of the right branch
+
+### Left Branch Node ID : 
+
+The nodeID of the left branch
+
+
+
+
 ## Configuration
 
-### On ObjectPage
-
 <img src="https://raw.githubusercontent.com/nevakee716/Tree/master/screen/2.png" alt="Drawing" style="width: 95%;"/>
-
-### On IndexPage
-
-<img src="https://raw.githubusercontent.com/nevakee716/Tree/master/screen/3.png" alt="Drawing" style="width: 95%;"/>
 
 
 
