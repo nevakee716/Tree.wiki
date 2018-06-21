@@ -1,11 +1,12 @@
 # Tree Layout
 
-| Name             | Status  | Stable | Work but need more test | Nightly | Updated by        |
-|------------------|---------|--------|-------------------------|---------|-------------------|
-| Tree Layout      | Version | x      | 1.2                     | 1.x     | Mathias PFAUWADEL |
+| Name             | Version | Updated by        |
+|------------------|---------|-------------------|
+| Tree Layout      | 1.4     | Mathias PFAUWADEL |
 
 ## Patch Notes
 
+* 1.4 : Custom Display String Support
 * 1.3 : You use the layout in 
 * 1.0 : 1st version working
 
@@ -13,7 +14,7 @@
 
 * SearchText Box
 * More Options
-* Custom Display String Support
+* 
 
 
 ## Description:
